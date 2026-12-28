@@ -1,0 +1,13 @@
+# eigene Spieldaten: Datenbank, gespeicherte Daten des Spiels, Sicherungen
+data/
+backup/
+*.db
+*.db-journal
+WTF/
+SavedVariables/
+SellerProfit.lua.bak
+/SellerProfit.lua
+
+__pycache__/
+*.pyc
+/fenster*.html

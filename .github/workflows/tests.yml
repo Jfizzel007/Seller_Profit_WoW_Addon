@@ -1,0 +1,30 @@
+name: Tests
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y luajit
+      - name: Lua-Dateien prüfen
+        run: python tools/lua_check.py
+      - name: Lua-Tests
+        run: |
+          luajit tests/test_calc.lua
+          luajit tests/test_smoke.lua
+      - name: Beispieldaten sind auf dem Stand des Addons
+        run: |
+          luajit tests/beispiel.lua spielstand > beispiel/SellerProfit.lua
+          luajit tests/beispiel.lua ergebnis > beispiel/ergebnis.txt
+          git diff --exit-code beispiel
+      - name: Python-Tests
+        run: for t in tests/test_*.py; do python "$t" || exit 1; done

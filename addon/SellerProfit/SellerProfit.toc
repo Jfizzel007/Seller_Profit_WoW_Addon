@@ -1,0 +1,22 @@
+## Interface: 16001
+## Title: Seller Profit
+## Notes: Zeigt, welche herstellbaren Gegenstände beim Händler mehr einbringen, als ihre Materialien im Auktionshaus kosten.
+## Author: Jfizzel007
+## Version: 0.8.1
+## SavedVariables: SellerProfitDB
+
+Core.lua
+Calc.lua
+Bonus.lua
+Items.lua
+Inventory.lua
+Ledger.lua
+Recipes.lua
+Auction.lua
+Style.lua
+UI.lua
+Farm.lua
+Panels.lua
+Fish.lua
+Cook.lua
+Minimap.lua

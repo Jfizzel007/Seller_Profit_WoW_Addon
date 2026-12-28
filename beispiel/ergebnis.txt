@@ -1,0 +1,12 @@
+Barbarischer Eisenhelm;1387;31;35562
+Raptorbalgharnisch;1064;14;13348
+Echtsilberbarren;270;26;6285
+Scharfe Wolfrippchen;162;240;33048
+Knuspriger Donnerechsenschwanz;147;130;17446
+Leinentasche;68;633;33558
+Eisenbarren;38;224;7360
+Eiserne Gürtelschnalle;38;224;7360
+Blutwurst;21;85;1450
+Leinenstoffballen;6;1330;6460
+Weißes Leinenhemd;6;1330;6460
+Grober Wetzstein;2;630;900
