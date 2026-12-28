@@ -10,9 +10,9 @@
 | 0.5.1 | Ersatz für einen fehlenden Realm-Namen (siehe unten) | am 22.11.2026 fiel auf, dass das nicht reichte |
 | 0.6 | Vermächtnis-Boni, zwei neue Spalten im Farm-Fenster | ja, 22.11.2026 |
 | 0.7.0 | einheitliches Aussehen, Reiter, Knopf an der Minikarte, Fenster „Angeln" | ja, 22.11.2026, außer dem Mitzählen der Angelfänge |
-| 0.7.1 | Feilschen wird nicht mehr umgerechnet, Korrekturen an der Darstellung | nein |
-| 0.8.0 | Fenster „Kochen" mit Fundort der Zutat | nein |
-| 0.8.1 | Bestand (`Inventory.lua`) und Ereignisverteiler (`Core.lua`) neu geschrieben; die Bilanz ordnet Verkäufe nachträglich zu; Lua-Tests für alle Module; Beispieldaten | nein |
+| 0.7.1 | Feilschen wird nicht mehr umgerechnet, Korrekturen an der Darstellung | ja, zusammen mit 0.8.0 |
+| 0.8.0 | Fenster „Kochen" mit Fundort der Zutat | ja |
+| 0.8.1 | Bestand (`Inventory.lua`) und Ereignisverteiler (`Core.lua`) neu geschrieben; die Bilanz ordnet Verkäufe nachträglich zu; Lua-Tests für alle Module; Beispieldaten | noch nicht |
 
 ## Zwei Fehler, die erst das Spiel gezeigt hat
 

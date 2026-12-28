@@ -88,8 +88,8 @@ jedem Push auch auf GitHub.
 
 ## Stand und Grenzen
 
-- **Im Spiel gelaufen sind die Versionen 0.1 bis 0.7.0.** Die Fassung hier ist 0.8.1. Das Fenster „Kochen", das
-  Mitzählen der Angelfänge und die in 0.8.1 neu geschriebenen Teile sind bisher nur außerhalb des Spiels getestet.
+- **Im Spiel gelaufen ist das Addon bis Version 0.8.0.** Die Fassung hier ist 0.8.1. Die darin neu geschriebenen Teile
+  (Bestand und Ereignisverteiler) sind bisher nur außerhalb des Spiels getestet.
 - Die nachgebildete Spielwelt prüft den Code gegen meine Annahmen über das Spiel, nicht gegen das Spiel selbst.
 - Ein Preis im Auktionshaus ist kein sicherer Erlös. Das Addon weist in der Liste darauf hin.
 
