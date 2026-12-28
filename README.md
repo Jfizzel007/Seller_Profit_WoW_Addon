@@ -98,7 +98,7 @@ Alle Annahmen und offenen Fragen stehen in [docs/ANNAHMEN.md](docs/ANNAHMEN.md),
 
 ## Wie es entstanden ist
 
-Im November 2026 in der Freizeit, gebaut mit einem KI-Assistenten als Programmierpartner. Idee, Anforderungen und die
+Im November 2026 in der Freizeit, gebaut mit Claude (Opus) von Anthropic als Programmierpartner. Idee, Anforderungen und die
 Tests im Spiel kamen von mir, der Code entstand im Wechselspiel. Drei Dinge haben dabei geholfen:
 
 - **Kleine Versionen mit Prüfliste:** Zu jeder Version gab es eine Liste, was im Spiel anzusehen ist. Was dabei
