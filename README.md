@@ -64,7 +64,7 @@ Ausloggen `Scans_importieren.bat` doppelklicken.
 
 ```
 addon/SellerProfit/   das Addon: 15 Lua-Module, keine fremde Bibliothek
-tools/                Import in die Datenbank, zwei Auswertungen, ein Prüfprogramm für Lua-Dateien
+tools/                Import in die Datenbank, Auswertungen, Lua-Prüfprogramm
 tests/                Tests und eine nachgebildete Spielwelt
 beispiel/             erfundener Spielstand und das Ergebnis des Addons dazu
 docs/                 Datenbank, Annahmen und Grenzen, Versionen
@@ -76,14 +76,15 @@ Welches Modul was macht, steht in [docs/ANNAHMEN.md](docs/ANNAHMEN.md#module).
 ## Tests
 
 ```
-luajit tests/test_calc.lua        302 Prüfungen der Rechnung
-luajit tests/test_smoke.lua       130 Prüfungen: ein ganzer Spieltag gegen die nachgebildete Spielwelt
-python tests/test_beispiel.py     Lua- und Python-Rechnung müssen dasselbe ergeben
-python tests/test_import.py       ebenso test_report.py, test_farm.py, test_lua_check.py (zusammen 97 Tests)
-python tools/lua_check.py         Schreibfehler und unbekannte Namen in den Lua-Dateien
+luajit tests/test_calc.lua      302 Prüfungen der Rechnung
+luajit tests/test_smoke.lua     130 Prüfungen: ein ganzer Spieltag
+python tests/test_beispiel.py   Lua und Python müssen gleich rechnen
+python tests/test_import.py     Import in die Datenbank
+python tools/lua_check.py       Schreibfehler in den Lua-Dateien
 ```
 
-Alle Tests laufen bei jedem Push auch auf GitHub.
+Dazu kommen `test_report.py`, `test_farm.py` und `test_lua_check.py`. Zusammen sind es 98 Python-Tests. Alles läuft bei
+jedem Push auch auf GitHub.
 
 ## Stand und Grenzen
 
